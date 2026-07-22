@@ -9,8 +9,8 @@
 
   html {
     scroll-behavior: smooth;
-    scrollbar-width: none; /* Firefox */
-    -ms-overflow-style: none; /* IE & Edge */
+    scrollbar-width: none; 
+    -ms-overflow-style: none; 
   }
 
   body {
@@ -41,7 +41,6 @@
   }
 }
 
-/* Hide scrollbar in Chrome, Edge & Safari */
 ::-webkit-scrollbar {
   display: none;
 }

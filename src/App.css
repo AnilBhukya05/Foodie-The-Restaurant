@@ -1,4 +1,3 @@
-/* Reserved for any component-specific overrides beyond Tailwind utilities. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.001ms !important;
