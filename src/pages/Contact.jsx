@@ -43,15 +43,11 @@ const Contact = () => {
   };
 
   const handleSubmit = (e) => {
-    // Stops the browser's native form submission (which is what causes
-    // a full page reload) — everything after this is handled by React.
     e.preventDefault();
 
-    // Wire this up to your booking API or email service of choice.
     setSubmitted(true);
     setForm(EMPTY_FORM);
 
-    // Hide the confirmation message after a few seconds.
     setTimeout(() => setSubmitted(false), 5000);
   };
 

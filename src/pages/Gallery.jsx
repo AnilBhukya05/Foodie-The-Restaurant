@@ -12,7 +12,7 @@ const IMAGES = [
   { src: g3, label: "Dishes" },
   { src: g4, label: "The Team" },
   { src: g5, label: "The Lounge" },
-  { src: g6, label: "Hall" },
+  { src: g6, label: "The Hall" },
 ];
 
 const Gallery = () => {

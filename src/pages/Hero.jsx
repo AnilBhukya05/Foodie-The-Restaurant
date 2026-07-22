@@ -6,20 +6,16 @@ import Reveal from "../components/Reveal";
 const Hero = () => {
   return (
     <section id="hero" className="relative min-h-screen w-full overflow-hidden">
-      {/* Background */}
       <img
         src={hero}
         alt="Restaurant interior"
         className="absolute inset-0 w-full h-full object-cover"
       />
 
-      {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/80"></div>
 
-      {/* Gradient Overlay */}
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/60"></div>
 
-      {/* Content */}
       <div className="relative z-10 flex items-center min-h-screen pt-24 pb-40 sm:pt-28">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 w-full">
           <div className="max-w-3xl mx-auto text-center flex flex-col items-center">
@@ -49,7 +45,6 @@ const Hero = () => {
                     Explore Menu
                     <FaArrowRight className="transition-transform duration-300 group-hover:translate-x-1.5" />
                   </span>
-                  {/* Diagonal light sweep on hover */}
                   <span className="absolute inset-0 z-0 -translate-x-full skew-x-12 bg-white/25 transition-transform duration-700 ease-out group-hover:translate-x-full" />
                 </a>
                 <a

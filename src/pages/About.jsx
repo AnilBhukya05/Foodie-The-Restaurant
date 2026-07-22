@@ -36,7 +36,6 @@ const About = () => {
           </span>
         </Reveal>
 
-        {/* Image — second on mobile, spans full height of the left column on desktop */}
         <Reveal className="relative order-2 lg:order-none lg:col-start-1 lg:row-start-1 lg:row-span-2">
           <div className="rounded-3xl overflow-hidden aspect-[4/5] max-w-md mx-auto lg:mx-0">
             <img
@@ -51,7 +50,7 @@ const About = () => {
           </div>
         </Reveal>
 
-        {/* Heading, paragraph, features, button — third on mobile, bottom-right column on desktop */}
+        
         <div className="order-3 lg:order-none lg:col-start-2 lg:row-start-2">
           <Reveal delay={100}>
             <h2 className="mt-2 lg:mt-0 text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight text-white">
@@ -96,7 +95,6 @@ const About = () => {
                 Discover Our Menu
                 <FaArrowRight className="w-0 opacity-0 -translate-x-2 transition-all duration-300 ease-out group-hover:w-4 group-hover:opacity-100 group-hover:translate-x-0" />
               </span>
-              {/* Diagonal light sweep on hover */}
               <span className="absolute inset-0 z-0 -translate-x-full skew-x-12 bg-white/25 transition-transform duration-700 ease-out group-hover:translate-x-full" />
             </a>
           </Reveal>

@@ -15,7 +15,7 @@ const Reveal = ({ children, delay = 0, className = "", as: Tag = "div" }) => {
           observer.disconnect();
         }
       },
-      { threshold: 0.05, rootMargin: "0px 0px 120px 0px" }
+      { threshold: 0.05, rootMargin: "0px 0px 120px 0px" },
     );
 
     observer.observe(node);
