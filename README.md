@@ -1,16 +1,36 @@
-# React + Vite
+# 🍽️ Foodie — Premium Restaurant Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, fully responsive restaurant landing page built with **React**, **Vite**, and **Tailwind CSS** — featuring scroll-triggered animations, an animated stats counter, a tabbed menu, an interactive gallery, and a working reservation form UI.
 
-Currently, two official plugins are available:
+![React]
+![Vite]
+![TailwindCSS]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🎨 **Modern, responsive UI** — mobile-first design tested from small phones up to large desktops
+- 🖱️ **Scroll-triggered animations** — sections fade and slide into view as you scroll (`IntersectionObserver`-based)
+- 🔢 **Animated stat counters** — hero stats count up from 0 once they enter the viewport
+- 🍔 **Tabbed menu** — switch between Starters, Main Course, Desserts, and Drinks with veg/spicy indicators
+- 🖼️ **Interactive gallery** — hover-zoom on desktop, always-visible captions on mobile/touch
+- 📩 **Reservation form** — client-side validated contact form with success feedback and auto-reset
+- 🗺️ **Embedded map** — no API key required
+- ⚡ **Fast build** — powered by Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+| Category   | Tech |
+|------------|------|
+| Framework  | [React 18] |
+| Bundler    | [Vite 5] |
+| Styling    | [Tailwind CSS 3] |
+| Icons      | [react-icons] |
+| Fonts      | [Poppins] |
+
+---
+
